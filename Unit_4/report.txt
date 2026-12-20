@@ -1,0 +1,5 @@
+Lines: 24
+Words: 128
+Characters: 1040
+Severity: {'INFO': 8, 'WARNING': 8, 'ERROR': 8}
+Top words: [('01', 49), ('00', 49), ('2026', 24), ('info', 8), ('request', 8)]
